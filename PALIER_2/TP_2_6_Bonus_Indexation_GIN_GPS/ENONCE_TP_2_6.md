@@ -1,6 +1,6 @@
-# 🔬 LAB INTENSIF : TP 1.3 — MOTEUR « COURTAGE MATCH » (< 10 MS) & RADAR GPS
+# 🔬 LAB INTENSIF : TP BONUS 2.6 — MOTEUR « COURTAGE MATCH » (< 10 MS) & RADAR GPS
 ## Département : Data, IA & Edge Systems — Projet Fil Rouge Swintel
-## Module associé : Module 1.3 — Optimisation, Indexation B-Tree / GIN & Requêtes Géospatiales
+## Module associé : Module 2.4 (Approfondissement Indexation GIN Module 1.3 GPS) — Optimisation, Indexation B-Tree / GIN & Requêtes Géospatiales
 ## Durée : 4 heures cron (13h30 - 17h30) | Modalité : 100 % Individuel
 
 ---

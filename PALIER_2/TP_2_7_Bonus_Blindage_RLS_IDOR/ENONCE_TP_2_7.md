@@ -1,6 +1,6 @@
-# 🔬 LAB INTENSIF : TP 1.2 — BLINDAGE RLS & BOUCLIER ANTI-IDOR
+# 🔬 LAB INTENSIF : TP BONUS 2.7 — BLINDAGE RLS & BOUCLIER ANTI-IDOR
 ## Département : Data, IA & Edge Systems — Projet Fil Rouge Swintel
-## Module associé : Module 1.2 — Sécurité Row-Level Security (RLS) & Isolation Multi-Locataires
+## Module associé : Passerelle Palier 2 -> Palier 3 (Sécurité RLS Module 1.2 Anti-IDOR) — Sécurité Row-Level Security (RLS) & Isolation Multi-Locataires
 ## Durée : 4 heures cron (13h30 - 17h30) | Modalité : 100 % Individuel
 
 ---
