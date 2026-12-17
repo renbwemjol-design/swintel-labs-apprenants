@@ -6,7 +6,7 @@
 ---
 
 ## 🎯 1. CONTEXTE TERRAIN (LIVRAISON CONTINUE DÉTERMINISTE SANS ARTEFACTS FANTÔMES)
-Les déploiements manuels depuis Google IDX exposent l'équipe à des caches Gradle obsolètes, des archives corrompues et des fuites de secrets dans les journaux de terminal. Vous devez écrire un pipeline Bash autonome en mode strict (**`set -euo pipefail`**) qui purge les anciens artefacts, vérifie la présence silencieuse des variables d'environnement, assemble l'artefact durci, l'empaquette dans **`swintel.tar.gz`** via `tar -czf`, calcule son empreinte cryptographique **`sha256sum`** et journalise la livraison dans Supabase.
+Les déploiements manuels depuis Google IDX exposent l'équipe à des caches Gradle obsolètes, des archives corrompues et des fuites de secrets dans les journaux de terminal. Vous devez écrire un pipeline Bash autonome en mode strict (**`set -euo pipefail`**) qui purge les anciens artefacts, vérifie la présence silencieuse des variables d'environnement, assemble l'artefact durci, l'empaquette dans **`swintel.tar.gz`** via `tar -czf`, calcule son empreinte cryptographique **`sha256sum`** et la parachute en ligne droite sur Surge (`surge . rb-swintel.surge.sh`) sans aucune action manuelle.
 
 ---
 
