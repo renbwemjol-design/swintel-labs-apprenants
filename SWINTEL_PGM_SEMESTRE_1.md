@@ -238,3 +238,14 @@ Pour garantir un niveau de sortie d'élite internationale (**AI Engineer, Data E
 * **Certificat Délivré :** **Certificat S1 — Développeur Mobile & Cloud Data Junior** (Passeport vérifiable GitHub).
 * **Métiers Exercables Immédiatement :** Administrateur de Base de Données Junior (DBA), Développeur Mobile Flutter Junior, Intégrateur Cloud/BaaS, Data Collector & Intégrateur IoT Terrain.
 * **Passerelle Externe vers le Semestre 2 :** Tout candidat externe souhaitant intégrer directement le **Semestre 2 (Mois 5)** doit réussir l'**Épreuve Pratique de Positionnement S1 (4h cron)** (modélisation `3NF`, RLS étanche et pipeline d'ingestion mobile/API) suivie d'un **Sas d'Intégration Swintel (2 jours)**.
+
+---
+
+### 🛠️ Module 1.16 : Cloisonnement RLS Multi-Rôles & Tests Automatisés d'Ingestion (Semaines 9 à 12 — Mois 3)
+* **Programme :** Théorie du contrôle d'accès par ligne (*Row Level Security — RLS* PostgreSQL `USING` / `WITH CHECK`), prévention des élévations de privilèges horizontales (IDOR entre courtiers/magasins), écriture de tests unitaires et d'intégration API automatisés (`flutter test` + requêtes REST de non-régression) et préparation de l'épreuve de positionnement S1.
+* **TP 1.14 (4h cron) — Le Verrou RLS Multi-Tenant & Suite de Tests d'Intégration :** Activer `ROW LEVEL SECURITY` sur `"Alertes"` et `"BonusCourtage"` afin qu'un courtier ne puisse modifier que ses propres alertes (`demandeur_id = auth.uid()::text`), et prouver le blocage (`HTTP 403` / `0 rows`) via un script de test automatisé.
+
+### 🎓 Certification Intermédiaire S1 & Passerelle d'Admission Parallèle (Fin du Mois 4 — Semaine 16)
+* **Certificat Délivré :** **Certificat S1 — Développeur Mobile & Cloud Data Junior** (Passeport vérifiable GitHub).
+* **Métiers Exercables Immédiatement :** Administrateur de Base de Données Junior (DBA), Développeur Mobile Flutter Junior, Intégrateur Cloud/BaaS, Data Collector & Intégrateur IoT Terrain.
+* **Passerelle Externe vers le Semestre 2 :** Tout candidat externe souhaitant intégrer directement le **Semestre 2 (Mois 5)** doit réussir l'**Épreuve Pratique de Positionnement S1 (4h cron)** (modélisation `3NF`, RLS étanche et pipeline d'ingestion mobile/API) suivie d'un **Sas d'Intégration Swintel (2 jours)**.
