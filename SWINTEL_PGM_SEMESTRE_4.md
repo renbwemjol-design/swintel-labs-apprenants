@@ -8,7 +8,7 @@
 *Focus : Topologie géospatiale, infrastructure asynchrone stochastique, intégration continue (CI/CD) et durcissement cryptographique des binaires de terrain.*
 
 ### 🛠️ Module 4.1 : Traitement Spatial Avancé & Topologie Géospatiale (PostGIS)
-*   **Calendrier :** Semaines 1 à 4 (Mois 12)
+*   **Calendrier :** Semaines 1 à 4 (Mois 15)
 *   **Programme :**
     *   *Semaines 1-2 :* Géométrie Algorithmique et Calcul Différentiel sur la Sphère Terrestre. Formalisation rigoureuse de la distance géodésique de Haversine sur un ellipsoïde de révolution (système de coordonnées WGS 84). Limites mathématiques des approximations planes à l'échelle d'une métropole comme Douala.
     *   *Semaines 3-4 :* Indexation Spatiale et Structures R-Tree (**GIST PostgreSQL**). Théorie des structures de données géospatiales : subdivision de l'espace par rectangles englobants minimums (*Minimum Bounding Boxes* - MBR). Algorithmique de partitionnement spatial (Arbres R) et implémentation de l'index spatial `GIST` sous l'extension PostGIS.
@@ -29,7 +29,7 @@
 *   **Ressources :** Stanford *CS260: Algorithm Design and Analysis - Computational Geometry* ; MIT OpenCourseWare *Geospatial Data Systems Optimization* ; *PostGIS in Action* (Regina O. Obe - Manning).
 
 ### 🛠️ Module 4.2 : Architectures Événementielles, CDC et Réplication Logique
-*   **Calendrier :** Semaines 5 à 8 (Mois 13)
+*   **Calendrier :** Semaines 5 à 8 (Mois 15)
 *   **Programme :**
     *   *Semaines 5-6 :* Protocoles de Communication Temps Réel (WebSockets & Postgres Realtime). Fonctionnement interne du bus d'événements CDC (*Change Data Capture*) : comment le *Write-Ahead Log* (WAL) de PostgreSQL diffuse les mutations d'états transactionnelles vers les clients connectés.
     *   *Semaines 7-8 :* Optimisation des tuyaux réactifs (*Stream Throttling*). Configuration de filtres de canaux restrictifs côté serveur pour intercepter uniquement les lignes d'autorité métier et économiser la RAM et la bande passante des terminaux de terrain.
@@ -49,7 +49,7 @@
 *   **Ressources :** *Designing Data-Intensive Applications* (Martin Kleppmann - Chapitre *Stream Processing*) ; Documentation officielle *PostgreSQL Logical Decoding & Write-Ahead Logging (WAL)*.
 
 ### 🛠️ Module 4.3 : Durcissement et Anti-Reverse Engineering de l'APK
-*   **Calendrier :** Semaines 9 à 12 (Mois 14)
+*   **Calendrier :** Semaines 9 à 12 (Mois 15)
 *   **Programme :**
     *   *Semaines 9-10 :* Théorie de la Décompilation et Analyse Statique de Binaires. Principes du Reverse-Engineering sur l'architecture ARM/Android : fonctionnement des désassembleurs (*jadx*, *apktool*). Analyse des vulnérabilités liées à l'exposition de chaînes en clair (danger du codage en dur des clés d'API et tokens JWT d'infrastructure).
     *   *Semaines 11-12 :* Obscurcissement, Cryptographie Locale et Gestion Cloud des Secrets. Algorithmes de transformation de graphes de flux d'exécution pour l'obfuscation de code (brouillage de symboles et destruction de la lisibilité des arbres syntaxiques abstraits - AST). Isolation absolue des secrets de production via les variables d'environnement (`Supabase Vault` / `Deno Env`).
@@ -69,7 +69,17 @@
 *   **Nom du Projet :** L'Écosystème de Courtage Éphémère, Synchrone, Géosécurisé et Durci.
 *   **Mission (En Binômes) :** Assembler l'infrastructure finale complète. Le projet intègre un mécanisme de fermeture synchrone et distribué via les WebSockets (si un vendeur prend un deal, les écrans flash des autres vendeurs de Douala se ferment automatiquement). Il implémente un algorithme de tri spatial basé sur un partitionnement de Voronoi (PostGIS) et injecte un pipeline CI/CD automatisé produisant un binaire Android totalement obfusqué et résistant au Reverse-Engineering. L'écosystème doit passer avec succès un test de charge simulant 1 000 connexions concurrentes de gérants avec une latence d'ingestion IA $< 1.5\text{s}$.
 
-### 🏁 Évaluation de Sortie & Diplôme de Fin de Cursus (Fin du Mois 15)
+### 🏁 Évaluation de Sortie & Diplôme de Fin de Cursus (Fin du Mois 16)
 *   **Livrable Final :** Soutenance collective du Projet Fil Rouge Swintel devant un jury d'Ingénieurs Cloud et d'Enseignants-Chercheurs. Les étudiants sont interrogés individuellement sur l'architecture globale, la rigueur mathématique des choix algorithmiques et la sécurité de l'infrastructure informatique.
 *   **Passeport de Compétences :** Topologie Géospatiale PostGIS (R-Tree/GIST), Change Data Capture (CDC WebSockets), Stream Throttling, Obfuscation de Binaires (AST Obscuration), Android App Hardening, Automatisation CI/CD (DevOps / Bash scripting), High Load Architecture Optimization.
 *   **Métiers Praticables :** MLOps Engineer, Data Engineer Lead, Cryptographic & DevOps Engineer, Cloud Architect, Systems & Realtime Engineer.
+
+---
+
+### 🛠️ Module 4.4 : Gouvernance CI/CD GitHub Actions, Pull Requests & ADR (Semaines 7 à 8 — Mois 14)
+* **Programme :** Automatisation YAML **GitHub Actions** (lint, tests unitaires, audit sécurité bloquant, build zéro-cache `tar -czvf swintel.tar.gz` + empreinte `sha256sum`), revue de code par *Pull Requests* croisées et rédaction d'**ADR (*Architecture Decision Records*)**.
+* **TP 4.12 (4h cron) — Le Gardien CI/CD GitHub Actions & Gouvernance ADR :** Valider un workflow YAML multi-étapes bloquant tout déploiement en cas d'échec de test ou de fuite de secret, et publier l'ADR officiel justifiant PostGIS `GIST` + `HNSW`.
+
+### 🏆 Mini-Projet Final Inter-Majeures & Diplôme de Fin de Cursus (Semaines 9 à 16 — Mois 15–16)
+* **Escouades Pluridisciplinaires (3 Apprenants : 1 Maj. A [AI] + 1 Maj. B [Big Data/Cloud] + 1 Maj. C [Cybersécurité]) :** Assemblage bout en bout de **Swintel Automotive Network** validé sous **test de charge de 1 000 connexions concurrentes** (`Voronoï/GIST < 5 ms`, `CDC < 250 ms`, `Agent MCP/RAGAS < 1.5 s`, `APK obfusquée 100 % OWASP`, `GitHub Actions + Terraform`).
+* **🎓 Diplôme Final SWINTEL Academy (Bac+5 Équivalent Professionnel — Fin Mois 16) :** *Maj. A :* **AI & Context Engineer Lead** • *Maj. B :* **Cloud & Big Data Architect** • *Maj. C :* **Cybersecurity & DevSecOps Engineer**.
