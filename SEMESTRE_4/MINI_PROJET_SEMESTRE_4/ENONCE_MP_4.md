@@ -38,3 +38,14 @@ Complétez `mp_4_starter.ts` (Deno / TypeScript) pour orchestrer la Matrice de C
 ## 📚 5. RESSOURCES AUTORISÉES (BILINGUES EN / FR)
 * 🇬🇧 **Architecture & Standards :** **PostGIS Official Docs** (`ST_VoronoiPolygons` & `ST_DWithin`), **Martin Kleppmann** (*Designing Data-Intensive Applications*), **OWASP MASVS / MASTG** & **GNU Bash Reference Manual**.
 * 🇫🇷 **Francophones :** **IGN France** (*WGS 84*), **INRIA** (*Systèmes distribués temps réel*) & **ANSSI** (*Sécurité mobile et CI/CD*).
+
+---
+
+## 👥 6. ARCHITECTURE DES ESCOUADES INTER-MAJEURES & TEST DE CHARGE (1 000 CONNEXIONS)
+* **Composition des Escouades (3 Apprenants) :** **1 Maj. A (AI & Context)** + **1 Maj. B (Big Data & Cloud)** + **1 Maj. C (Cybersécurité & DevSecOps)**.
+* **Exigences de Production & Banc de Charge :** L'écosystème assemblé doit encaisser **1 000 connexions concurrentes** avec : routage Voronoï/GIST `< 5 ms`, bus CDC Realtime avec fermeture synchrone `< 250 ms` ($\ge 70\%$ économie trafic), agent IA/MCP/RAGAS `< 1.5 s` (`Faithfulness >= 0.85`), APK durcie (`score OWASP = 100 %`), pipeline GitHub Actions CI/CD + Terraform et ADR signé.
+
+## 🏅 7. GRILLE OFFICIELLE DE CERTIFICATION DU JURY CTO (20 POINTS)
+1. **Socle Collectif Inter-Majeures & Banc de Charge 1 000 Connexions (8 pts) :** Assemblage fluide, 0 erreur sous charge, fermeture synchrone des deals et qualité des *Pull Requests* / ADR.
+2. **Contribution Technique de Spécialisation (8 pts) :** *Maj. A :* Pipeline Whisper + Levenshtein + `pgvector`/HNSW + MCP/RAGAS (`< 1.5 s`) | *Maj. B :* Topologie Voronoï/GIST (`< 5 ms`) + CDC WAL + Terraform IaC + OpenTelemetry | *Maj. C :* Reverse-engineering/Obfuscation APK + Coffre AEAD/Vault + Pentest API/OWASP `100 %` + SOC/SIEM.
+3. **Grand Oral Individuel au Tableau (4 pts) :** Défense mathématique et architecturale devant le Jury CTO (Major RJ & Ingénieurs Invités) pour l'obtention du **Diplôme Final SWINTEL Academy (Bac+5 Équivalent Professionnel)**.
