@@ -73,3 +73,14 @@
 *   **Livrables Techniques :** L'écosystème Swintel possède une intelligence sémantique déportée sur le Cloud (`Whisper` + `Deno Edge` + `Levenshtein` + `Perceptron` + `pgvector/HNSW`).
 *   **Passeport de Compétences :** AI Engineering, Context & Prompt Engineering, Serverless Deno Edge, Fuzzy NLP, Algèbre Vectorielle & Backpropagation, Similarité Cosinus & Indexation HNSW.
 *   **Métiers Praticables :** AI Engineer, NLP Specialist, Backend Edge Developer, Context Engineer, Prompt Engineer.
+
+---
+
+## 🧭 ARCHITECTURE DES 3 MAJEURES DE SPÉCIALISATION (SEMESTRE 3 — MOIS 9 À 12)
+* **Majeure A — AI & Context Engineering (Modules 3.1 à 3.5) :** Intègre le **Module 3.5 (LLMs Structurés, Tool Calling / MCP & Évaluation RAGAS)** — `TP 3.16` (4h cron : validation stricte JSON Schema + appels d'outils déterministes + calcul des scores *Faithfulness / Relevance* et FinOps tokens).
+* **Majeure B — Big Data & Cloud Architecture (Module 3.6) :** Orchestration de pipelines distribués (DAGs Airflow/Dagster), **Infrastructure-as-Code (Terraform/OpenTofu, VPC/IAM/S3)**, observabilité (**OpenTelemetry + Prometheus/Grafana**) & FinOps Cloud — `TP 3.17` (4h cron).
+* **Majeure C — Cybersécurité & DevSecOps (Module 3.7) :** Cryptographie appliquée (**Supabase Vault `pgsodium`, AEAD `XChaCha20-Poly1305`**, PKI/TLS), **Sécurité Offensive & Défensive API/Web (OWASP Top 10 API, exploitation/remédiation IDOR, attaques JWT)** & détection d'intrusion SOC/SIEM — `TP 3.18` (4h cron).
+
+### 🎓 Certification Intermédiaire S3 (Fin du Mois 12 — Semaine 16)
+* **Certificat Délivré :** **Certificat S3 — Spécialiste Technique Certifié (Majeure A, B ou C)**.
+* **Métiers Exercables Immédiatement :** *Maj. A :* Context & Prompt Engineer, AI Application Developer • *Maj. B :* Big Data Engineer, Cloud Infrastructure Engineer • *Maj. C :* Pentester Junior (Mobile & API), Analyste SOC / Ingénieur DevSecOps.
