@@ -1,4 +1,4 @@
-# 🏛️ PROGRAMME TECHNIQUE : DÉPARTEMENT "DATA, IA & EDGE SYSTEMS"
+# 🏛️ PROGRAMME TECHNIQUE : DÉPARTEMENT "DATA, IA, CLOUD & CYBERSÉCURITÉ"
 ## Projet Fil Rouge : Écosystème Swintel Automotive Network (Douala, Zone CEMAC)
 ## Direction Scientifique & CTO : Major RJ (Enseignant-Chercheur en Mathématiques Appliquées)
 
@@ -7,34 +7,30 @@
 ## 📐 SECTION I : CADRAGE MÉTHODOLOGIQUE & PHILOSOPHIE DE L'ÉLITE
 
 ### 1. Le Filtre des Sciences Dures à l'Entrée
-Pour garantir un niveau de sortie d'élite internationale (**AI Engineer, Data Engineer, Context Engineer**), le recrutement est soumis à un barrage strict :
+Pour garantir un niveau de sortie d'élite internationale (**AI Engineer, Cloud & Big Data Architect, Cybersecurity & DevSecOps Engineer**), le recrutement est soumis à un barrage strict :
 *   **Diplômes exigés :** Licence (Bac+3) ou Master (Bac+4) en Mathématiques Appliquées, Physique Fondamentale, Informatique Théorique ou Élève-Ingénieur.
 *   **Concours d'entrée :** Épreuve technique individuelle portant sur l'Algèbre Linéaire (espaces vectoriels, matrices), les Probabilités Conditionnelles (Théorème de Bayes, processus stochastiques) et la Complexité Algorithmique (notation Grand $\mathcal{O}$).
 
 ### 2. Le Rythme du Flow Opérationnel (35h / Semaine)
 *   **Ancrage Théorique (Matins - 3h) :** Déconstruction mathématique des concepts (ressources *Stanford*, *MIT OpenCourseWare* et *Carnegie Mellon University*).
-*   **TP Commando (Après-midis - 4h Cron) :** Lab intensif 100 % individuel sous Google IDX. L'I.A. (Cursor, Copilot) est autorisée uniquement comme copilote d'architecture.
+*   **TP Commando (Après-midis - 4h Cron) :** Lab intensif 100 % individuel sous Google IDX / GitHub Codespaces. L'I.A. (Cursor, Copilot) est autorisée uniquement comme copilote d'architecture.
 *   **Squad Sprint (Vendredi après-midi) :** Réunion en équipe de 4 à 5 apprenants. Fusion des briques individuelles validées dans le dépôt Git commun Swintel.
 *   **Règle d'or du CTO :** Chaque apprenant code personnellement 100 % des TP. Les 10 codes d'origine servent de *Master Code* de certification exclusif pour le Coach Technique.
 
 ---
 
-## 🏔️ SECTION II : SEMESTRE 1 / SEMESTRE 1 (Mois 1 à 4 — 16 Semaines — Tronc Commun 1/2) — Infrastructure & Collecte
+## 🏔️ SECTION II : SEMESTRE 1 (Mois 1 à 4 — 16 Semaines — Tronc Commun 1/2) — Infrastructure & Collecte
 *Focus : Acquisition de la donnée brute depuis le mobile, stockage étanche et gestion opérationnelle (12 semaines de modules/TP + 4 semaines de Mini-Projet S1 + Certification Métier).*
 
-### 📦 MODULE 1.1 : ÉPISTÉMOLOGIE DE LA DONNÉE, AUDIT & NORMALISATION DU SCHÉMA SWINTEL (Semaine 1)
-* **Notions Théoriques (Matinées) :**
-  * *Séance Inaugurale (Culture Data) :* Qu'est-ce qu'une donnée ? Pyramide DIKW (*Data $\rightarrow$ Information $\rightarrow$ Knowledge $\rightarrow$ Wisdom*), typologie des données (structurées, semi-structurées, non structurées), paradigme *Data-Centric AI* (*"Garbage In, Garbage Out"*) et limites des fichiers plats face aux SGBDR.
-  * *Fondements Mathématiques & Audit Swintel :* Théorie des ensembles, algèbre relationnelle ($\sigma, \pi, \bowtie$), audit des types PostgreSQL (`uuid`, `numeric` pour les montants FCFA, `timestamptz`), et normalisation rigoureuse (**1NF $\rightarrow$ 3NF**) appliquée aux 4 tables de production de Swintel (`"Magasins"`, `"Alertes"`, `"ReponsesAlertes"`, `"BonusCourtage"`).
-* **TP 1.1 : Le « Sabrage des Doublons » & Reconstruction Intègre (Après-midis)**
-  * *Problème réel :* En l'absence de contrainte d'unicité sur la table `"Magasins"`, des boutiques de Douala ont été enregistrées plusieurs fois avec des numéros de téléphone formatés différemment (`+237 699...` vs `699...`).
-  * *Livrable attendu :* Écrire un script SQL transactionnel utilisant des expressions de tables communes (**CTE / `WITH`**) et des fonctions de fenêtrage (**`ROW_NUMBER() OVER (PARTITION BY ...)`**) pour nettoyer et purger les doublons tout en conservant la fiche historique la plus ancienne, puis verrouiller la table avec une contrainte `UNIQUE` et proposer vos évolutions architecturales du schéma Swintel.
-* **Ressources Bilingues du Module 1.1 :**
-  * 🇬🇧 *Culture Data :* **UC Berkeley Data 8** (*Foundations of Data Science*) & **Andrew Ng** (*Data-Centric AI Resource Hub*).
-  * 🇬🇧 *Bases de Données :* **CMU 15-445 Database Systems** (Andy Pavlo — *Relational Model & Algebra*) & **PostgreSQL Official Docs** (*Window Functions & Constraints*).
-  * 🇫🇷 *Culture Data & IA :* **Collège de France — Chaire Sciences des Données** & **INRIA** (*De la donnée brute à l'Intelligence Artificielle*).
-  * 🇫🇷 *Bases de Données :* **Cours CNAM / INRIA** (*Modèle Relationnel, Algèbre Relationnelle et Normalisation 1NF-3NF* par Serge Abiteboul) & **Documentation PostgreSQL en Français**.
-
+### 🛠️ Module 1.1 : Épistémologie de la Donnée, Audit & Normalisation du Schéma Swintel
+*   **Calendrier :** Semaine 1 (Jours 1-3)
+*   **Programme :** Pyramide DIKW (*Data $\rightarrow$ Information $\rightarrow$ Knowledge $\rightarrow$ Wisdom*), typologie des données, paradigme *Data-Centric AI* (*"Garbage In, Garbage Out"*), théorie des ensembles, algèbre relationnelle ($\sigma, \pi, \bowtie$), audit des types PostgreSQL (`uuid`, `numeric` pour les montants FCFA, `timestamptz`) et normalisation rigoureuse (**1NF $\rightarrow$ 3NF**) appliquée aux 4 tables de production Swintel (`"Magasins"`, `"Alertes"`, `"ReponsesAlertes"`, `"BonusCourtage"`).
+*   **Code Swintel Fil Rouge :** Contrainte d'unicité et d'intégrité relationnelle du schéma `public."Magasins"` :
+    ```sql
+    ALTER TABLE public."Magasins" ADD CONSTRAINT magasins_telephone_unique UNIQUE (telephone);
+    ```
+*   **TP 1.1 (4h cron) — Le « Sabrage des Doublons » & Reconstruction Intègre :** Écrire un script SQL transactionnel utilisant des CTE (`WITH`) et des fonctions de fenêtrage (`ROW_NUMBER() OVER (PARTITION BY ...)`) pour purger les boutiques enregistrées en double à Douala tout en conservant la fiche historique la plus ancienne, puis verrouiller la table avec `UNIQUE`.
+*   **Ressources Bilingues du Module :** 🇬🇧 **UC Berkeley Data 8**, **Andrew Ng** (*Data-Centric AI*), **CMU 15-445** (Andy Pavlo) & **PostgreSQL Docs** | 🇫🇷 **Collège de France** (*Sciences des Données*), **INRIA** & **CNAM** (Serge Abiteboul — *Modèle Relationnel & Normalisation 1NF-3NF*).
 
 ### 🛠️ Module 1.2 : Cloud de Données Opérationnel (BaaS - Supabase Base)
 *   **Calendrier :** Semaine 1 (Jours 4-5)
@@ -219,33 +215,27 @@ Pour garantir un niveau de sortie d'élite internationale (**AI Engineer, Data E
 *   **TP 1.13 (4h cron) — L'Amortisseur de Temps de Réponse GPS :** Intégrer un verrou temporel (`timeLimit: const Duration(seconds: 3)`) sur le capteur GPS. En cas de signal faible en boutique, avorter la recherche et injecter les coordonnées de repli de Camp Yabassi (`4.0510, 9.7679`).
 *   **Ressources :** *Mobile App Onboarding Data Architectures* (Google I/O) ; Documentation *Supabase Data Storage API*.
 
-### 📁 Mini-Projet de Fin de Semestre 1 (Semaines 9 à 12 — Durée : 1 Mois)
+
+### 🛠️ Module 1.16 : Cloisonnement RLS Multi-Rôles & Tests Automatisés d'Ingestion
+*   **Calendrier :** Semaines 9 à 12 (Mois 3)
+*   **Programme :** Théorie du contrôle d'accès par ligne (*Row Level Security — RLS* PostgreSQL `USING` / `WITH CHECK`), prévention des élévations de privilèges horizontales (IDOR entre courtiers et magasins de Douala), écriture de tests unitaires et d'intégration API automatisés (`flutter test` + suites de non-régression REST) et préparation de l'épreuve de positionnement S1.
+*   **Code Swintel Fil Rouge :** Politique d'isolation transactionnelle sur `public."Alertes"` :
+    ```sql
+    ALTER TABLE public."Alertes" ENABLE ROW LEVEL SECURITY;
+    CREATE POLICY "isolation_update_courtier" ON public."Alertes" FOR UPDATE USING (demandeur_id = auth.uid()::text);
+    ```
+*   **TP 1.14 (4h cron) — Le Verrou RLS Multi-Tenant & Suite de Tests d'Intégration :** Activer `ROW LEVEL SECURITY` sur `"Alertes"` et `"BonusCourtage"` afin qu'un courtier ne puisse modifier que ses propres alertes, et prouver le blocage d'une tentative IDOR croisée (`0` ligne modifiée) via un script de test automatisé.
+*   **Ressources Bilingues du Module :** 🇬🇧 **PostgreSQL Official Docs** (*Row Security Policies*) & **OWASP API Security Top 10** (*API1: Broken Object Level Authorization — IDOR*) | 🇫🇷 **ANSSI** (*Recommandations pour le cloisonnement multi-locataires*) & **Documentation PostgreSQL FR** (*Politiques de sécurité au niveau des lignes*).
+
+### 📁 Mini-Projet de Fin de Semestre 1 (Semaines 13 à 16 — Durée : 1 Mois)
 *   **Nom du Projet :** L'Infrastructure d'Enrôlement Multimédia Éco-Efficiente.
-*   **Mission (En Binômes) :** Déployer et sécuriser un environnement BaaS complet pour une flotte de 35 magasins avec cloisonnement étanche des compartiments de stockage d'images. Les binômes doivent automatiser la génération des chemins uniques, associer les URLs publiques aux tables relationnelles et valider la synchronisation hors-ligne.
+*   **Mission (En Binômes) :** Déployer et sécuriser un environnement BaaS complet pour une flotte de 35 magasins avec cloisonnement étanche des compartiments de stockage d'images et politiques RLS multi-rôles. Les binômes doivent automatiser la génération des chemins uniques, associer les URLs publiques aux tables relationnelles et valider la synchronisation hors-ligne.
 
-### 🏁 Bilan d'Étape & Livrables Projet Fil Rouge (Fin du Mois 3)
-*   **Livrables Techniques :** Tables PostgreSQL (`Alertes`, `Magasins`, `Logs_Propulsion`) déployées et indexées. L'écran `ecran_enregistrement.dart` capte et propulse les façades et positions GPS. L'APK gère le routage d'amorçage via la mémoire flash locale.
-*   **Passeport de Compétences :** Modélisation Relationnelle Postgres, Architecture BaaS (Supabase), Pipeline d'Ingestion Hybride Multimédia, Développement Réactif Mobile (Flutter/Dart), Interconnexion Matérielle (Sensor Ingestion), Programmation Défensive sous Contrainte Réseau.
-*   **Métiers Praticables :** Administrateur de Base de Données Junior (DBA), Data Collector Cloud, Intégrateur IoT de Collecte, Développeur Mobile Junior.
-
----
-
-### 🛠️ Module 1.16 : Cloisonnement RLS Multi-Rôles & Tests Automatisés d'Ingestion (Semaines 9 à 12 — Mois 3)
-* **Programme :** Théorie du contrôle d'accès par ligne (*Row Level Security — RLS* PostgreSQL `USING` / `WITH CHECK`), prévention des élévations de privilèges horizontales (IDOR entre courtiers/magasins), écriture de tests unitaires et d'intégration API automatisés (`flutter test` + requêtes REST de non-régression) et préparation de l'épreuve de positionnement S1.
-* **TP 1.14 (4h cron) — Le Verrou RLS Multi-Tenant & Suite de Tests d'Intégration :** Activer `ROW LEVEL SECURITY` sur `"Alertes"` et `"BonusCourtage"` afin qu'un courtier ne puisse modifier que ses propres alertes (`demandeur_id = auth.uid()::text`), et prouver le blocage (`HTTP 403` / `0 rows`) via un script de test automatisé.
+### 🏁 Bilan d'Étape & Livrables Projet Fil Rouge (Fin du Mois 4)
+*   **Livrables Techniques :** Tables PostgreSQL (`Alertes`, `Magasins`, `ReponsesAlertes`, `BonusCourtage`, `Logs_Propulsion`) déployées, indexées et protégées par RLS. L'écran `ecran_enregistrement.dart` capte et propulse les façades et positions GPS. L'APK gère le routage d'amorçage via la mémoire flash locale.
+*   **Passeport de Compétences :** Modélisation Relationnelle Postgres (`1NF–3NF`), Architecture BaaS (Supabase), Pipeline d'Ingestion Hybride Multimédia, Développement Réactif Mobile (Flutter/Dart), Interconnexion Matérielle (Sensor Ingestion), Sécurité RLS & Programmation Défensive sous Contrainte Réseau.
 
 ### 🎓 Certification Intermédiaire S1 & Passerelle d'Admission Parallèle (Fin du Mois 4 — Semaine 16)
-* **Certificat Délivré :** **Certificat S1 — Développeur Mobile & Cloud Data Junior** (Passeport vérifiable GitHub).
-* **Métiers Exercables Immédiatement :** Administrateur de Base de Données Junior (DBA), Développeur Mobile Flutter Junior, Intégrateur Cloud/BaaS, Data Collector & Intégrateur IoT Terrain.
-* **Passerelle Externe vers le Semestre 2 :** Tout candidat externe souhaitant intégrer directement le **Semestre 2 (Mois 5)** doit réussir l'**Épreuve Pratique de Positionnement S1 (4h cron)** (modélisation `3NF`, RLS étanche et pipeline d'ingestion mobile/API) suivie d'un **Sas d'Intégration Swintel (2 jours)**.
-
----
-
-### 🛠️ Module 1.16 : Cloisonnement RLS Multi-Rôles & Tests Automatisés d'Ingestion (Semaines 9 à 12 — Mois 3)
-* **Programme :** Théorie du contrôle d'accès par ligne (*Row Level Security — RLS* PostgreSQL `USING` / `WITH CHECK`), prévention des élévations de privilèges horizontales (IDOR entre courtiers/magasins), écriture de tests unitaires et d'intégration API automatisés (`flutter test` + requêtes REST de non-régression) et préparation de l'épreuve de positionnement S1.
-* **TP 1.14 (4h cron) — Le Verrou RLS Multi-Tenant & Suite de Tests d'Intégration :** Activer `ROW LEVEL SECURITY` sur `"Alertes"` et `"BonusCourtage"` afin qu'un courtier ne puisse modifier que ses propres alertes (`demandeur_id = auth.uid()::text`), et prouver le blocage (`HTTP 403` / `0 rows`) via un script de test automatisé.
-
-### 🎓 Certification Intermédiaire S1 & Passerelle d'Admission Parallèle (Fin du Mois 4 — Semaine 16)
-* **Certificat Délivré :** **Certificat S1 — Développeur Mobile & Cloud Data Junior** (Passeport vérifiable GitHub).
-* **Métiers Exercables Immédiatement :** Administrateur de Base de Données Junior (DBA), Développeur Mobile Flutter Junior, Intégrateur Cloud/BaaS, Data Collector & Intégrateur IoT Terrain.
-* **Passerelle Externe vers le Semestre 2 :** Tout candidat externe souhaitant intégrer directement le **Semestre 2 (Mois 5)** doit réussir l'**Épreuve Pratique de Positionnement S1 (4h cron)** (modélisation `3NF`, RLS étanche et pipeline d'ingestion mobile/API) suivie d'un **Sas d'Intégration Swintel (2 jours)**.
+*   **Certificat Délivré :** **Certificat S1 — Développeur Mobile & Cloud Data Junior** (Passeport vérifiable GitHub).
+*   **Métiers Exercables Immédiatement :** Administrateur de Base de Données Junior (DBA), Développeur Mobile Flutter Junior, Intégrateur Cloud/BaaS, Data Collector & Intégrateur IoT Terrain.
+*   **Passerelle Externe vers le Semestre 2 :** Tout candidat externe souhaitant intégrer directement le **Semestre 2 (Mois 5)** doit réussir l'**Épreuve Pratique de Positionnement S1 (4h cron)** (modélisation `3NF`, RLS étanche et pipeline d'ingestion mobile/API) suivie d'un **Sas d'Intégration Swintel (2 jours)**.
