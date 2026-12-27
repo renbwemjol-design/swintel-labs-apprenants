@@ -57,38 +57,27 @@
 *   **TP 3.16 (4h cron) — L'Orchestrateur MCP Structuré & Sentinelle Anti-Hallucination :** Valider un appel MCP `chercher_piece_swintel` et auditer les scores RAGAS dans `public."AuditMcpRagas"`.
 *   **Ressources Bilingues du Module :** 🇬🇧 **MCP Specification**, **RAGAS Docs** & **JSON Schema** | 🇫🇷 **INRIA** (*Fiabilité des LLMs*) & **ANSSI** (*Sécurité de l'IA générative*).
 
-### 🛠️ Module 3.6 : Pipelines Distribués, Infrastructure-as-Code & Observabilité (Majeure B — Big Data & Cloud)
-*   **Calendrier :** Semaines 1 à 12 (Mois 9–11)
-*   **Programme :** Orchestration de graphes de dépendances (**DAGs Airflow / Dagster**), gestion des reprises (*backfills*), **Infrastructure-as-Code (Terraform / OpenTofu : VPC, sous-réseaux, IAM moindre privilège, stockage objet S3)**, observabilité (**OpenTelemetry + Prometheus/Grafana**) et gouvernance **FinOps Cloud**.
-*   **Code Swintel Fil Rouge :** Contrôle de budget FinOps et de latence `p99` dans l'audit d'infrastructure `AuditIacOtel` :
-    ```typescript
-    const finopsOk = latenceP99 < 150 && coutMensuelUsd <= 50;
+
+### 🛠️ Module 3.1 B : Orchestration de Pipelines Distribués & Contrats de Données (Majeure B — Big Data & Cloud)
+*   **Calendrier :** Semaines 1 à 2 (Mois 9)
+*   **Programme :** Théorie des graphes orientés acycliques (DAGs) d'orchestration (**Apache Airflow / Dagster**), idempotence des tâches, gestion des reprises (*backfills*) et contrats de données (*Data Contracts*).
+*   **Code Swintel Fil Rouge :** Définition d'un DAG quotidien d'agrégation des transactions de Douala :
+    ```python
+    with DAG("swintel_etl_quotidien", schedule="@daily", catchup=True) as dag:
+        extract_oltp >> validate_contract >> load_lakehouse
     ```
-*   **TP 3.17 (4h cron) — Le Provisionneur IaC Terraform & Sentinelle OpenTelemetry :** Valider un plan Terraform déclarant `4` ressources (`vpc`, `subnet`, `iam_role`, `s3_bucket`), contrôler `p99 < 150 ms` et le plafond FinOps, et journaliser dans `public."AuditIacOtel"`.
-*   **Ressources Bilingues du Module :** 🇬🇧 **HashiCorp Terraform Docs**, **OpenTelemetry Specification** & **CNCF FinOps** | 🇫🇷 **INRIA** (*Systèmes distribués et observabilité*).
+*   **TP 3.1 B (4h cron) — L'Orchestrateur de Pipelines Résilient :** Concevoir un pipeline DAG idempotent avec validation de schéma et reprise automatique sur erreur réseau.
+*   **Ressources Bilingues du Module :** 🇬🇧 **Apache Airflow & Dagster Docs** & **Martin Kleppmann** (*DDIA*) | 🇫🇷 **INRIA** (*Ordonnancement de flux de données distribués*).
 
-### 🛠️ Module 3.7 : Cryptographie Appliquée, Pentest API & Détection SOC/SIEM (Majeure C — Cybersécurité & DevSecOps)
-*   **Calendrier :** Semaines 1 à 12 (Mois 9–11)
-*   **Programme :** Coffre-fort cryptographique (**Supabase Vault `pgsodium`**, chiffrement authentifié **AEAD `XChaCha20-Poly1305` / `AES-256-GCM`**), sécurité offensive et défensive API/Web (**OWASP Top 10 API**, exploitation/remédiation IDOR, attaques JWT `alg:none`, injections SQL) et corrélation d'alertes **SOC / SIEM**.
-*   **Code Swintel Fil Rouge :** Chiffrement authentifié AEAD et filtrage des tentatives d'intrusion dans `AuditCyberSoc` :
-    ```typescript
-    const cipher = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, data);
+### 🛠️ Module 3.2 B : Architecture Lakehouse, Formats Colonnaires & Partitionnement (Majeure B — Big Data & Cloud)
+*   **Calendrier :** Semaines 3 à 4 (Mois 9)
+*   **Programme :** Anatomie des formats colonnaires (**Apache Parquet**, encodage RLE/Dremel, *Predicate Pushdown*), tables transactionnelles **Apache Iceberg / Delta Lake**, requêtage fédéré **DuckDB** et partitionnement temporel PostgreSQL.
+*   **Code Swintel Fil Rouge :** Partitionnement mensuel de la table historique des alertes Swintel :
+    ```sql
+    CREATE TABLE public."Alertes_Archive" (id uuid, created_at timestamptz, montant_exact numeric) PARTITION BY RANGE (created_at);
     ```
-*   **TP 3.18 (4h cron) — Le Coffre-Fort AEAD & Sentinelle Anti-Intrusion API (SOC) :** Chiffrer un secret marchand par AEAD 256 bits, bloquer `3` attaques API (IDOR, JWT `alg:none`, SQLi) dans les logs SIEM et journaliser dans `public."AuditCyberSoc"`.
-*   **Ressources Bilingues du Module :** 🇬�� **OWASP API Security Top 10** & **WebCrypto / libsodium Docs** | 🇫🇷 **ANSSI** (*Bonnes pratiques cryptographiques et détection d'intrusion*).
-
-### 📁 Mini-Projet de Fin de Semestre 3 (Semaines 13 à 16 — Mois 12 — Durée : 1 Mois)
-*   **Nom du Projet :** Brique Avancée de Spécialisation (*Maj. A :* Engin Sémantique `pgvector`/HNSW + MCP/RAGAS `< 15 ms` | *Maj. B :* Architecture Cloud Terraform + Observabilité OpenTelemetry | *Maj. C :* Audit Red-Team & Bouclier Cryptographique AEAD/SOC).
-*   **Mission (En Binômes par Majeure) :** Livrer et valider sous banc d'essai la brique métier propre à sa Majeure avant assemblage inter-majeures au Semestre 4.
-
-### 🏁 Bilan d'Étape & Livrables Projet Fil Rouge (Fin du Mois 12)
-*   **Livrables Techniques :** *Maj. A :* Edge Functions Whisper/Levenshtein + `pgvector`/HNSW + évaluateur RAGAS | *Maj. B :* Infrastructure Terraform reproductible + métriques OpenTelemetry | *Maj. C :* Coffre AEAD + remédiation OWASP API `100 %` + règles SIEM.
-*   **Passeport de Compétences :** AI & Context Engineering (MCP/RAGAS/HNSW), Big Data & Cloud IaC (Terraform/OpenTelemetry/FinOps), Cybersécurité Offensive & Défensive (AEAD/OWASP/SOC).
-
-### 🎓 Certification Intermédiaire S3 (Fin du Mois 12 — Semaine 16)
-*   **Certificat Délivré :** **Certificat S3 — Spécialiste Technique Certifié (Majeure A, B ou C)**.
-*   **Métiers Exercables Immédiatement :** *Maj. A :* Context & Prompt Engineer, AI Application Developer • *Maj. B :* Big Data Engineer, Cloud Infrastructure Engineer • *Maj. C :* Pentester Junior (Mobile & API), Analyste SOC / Ingénieur DevSecOps.
-
+*   **TP 3.2 B (4h cron) — La Soute Colonnaire & Partitionnement Haute Volumétrie :** Partitionner 1 million d'alertes historiques et démontrer le *Partition Pruning* via `EXPLAIN ANALYZE` (`< 4 ms`).
+*   **Ressources Bilingues du Module :** 🇬🇧 **Apache Parquet & Iceberg Specs** & **DuckDB Engineering Blog** | 🇫🇷 **CNAM** (*Stockage colonnaire et bases de données analytiques*).
 ### 🛠️ Module 3.3 B : Streaming Distribué & Réplication Logique WAL (Majeure B — Big Data & Cloud)
 *   **Calendrier :** Semaines 5 à 6 (Mois 10)
 *   **Programme :** Architecture des journaux transactionnels (*Write-Ahead Log — WAL*), décodage logique `pgoutput`, bus événementiels temps réel (**Kafka / Redpanda / Supabase Realtime CDC**), garanties *At-Least-Once* et idempotence distribuée.
